@@ -44,14 +44,20 @@
             <div class="library-table-shell">
                 <table class="table library-table">
                     <caption class="sr-only">Official VNN-LIB libraries and the capabilities they currently provide.</caption>
+                    <colgroup>
+                        <col class="library-col-language">
+                        <col class="library-col-repo">
+                        <col span="5" class="library-col-capability">
+                    </colgroup>
                     <thead>
                         <tr>
                             <th scope="col">Language</th>
                             <th scope="col">Repository</th>
-                            <th scope="col">Syntax</th>
-                            <th scope="col">Semantics</th>
-                            <th scope="col">Parser</th>
-                            <th scope="col">Type-checker</th>
+                            <th scope="col">Query Syntax</th>
+                            <th scope="col">Query Semantics</th>
+                            <th scope="col">Query Parser</th>
+                            <th scope="col">Query Typing</th>
+                            <th scope="col">Solver invocation</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -69,6 +75,7 @@
                             <td><span class="capability-badge capability-badge-neutral" aria-label="Semantics not applicable">N/A</span></td>
                             <td><span class="capability-badge capability-badge-positive" aria-label="Parser available">Yes</span></td>
                             <td><span class="capability-badge capability-badge-positive" aria-label="Type-checker available">Yes</span></td>
+                            <td><span class="capability-badge capability-badge-positive" aria-label="Solver invocation supported">Yes</span></td>
                         </tr>
                         <tr>
                             <th scope="row">
@@ -84,6 +91,7 @@
                             <td><span class="capability-badge capability-badge-neutral" aria-label="Semantics not applicable">N/A</span></td>
                             <td><span class="capability-badge capability-badge-positive" aria-label="Parser available">Yes</span></td>
                             <td><span class="capability-badge capability-badge-positive" aria-label="Type-checker available">Yes</span></td>
+                            <td><span class="capability-badge capability-badge-positive" aria-label="Solver invocation supported">Yes</span></td>
                         </tr>
                         <tr>
                             <th scope="row">
@@ -99,6 +107,7 @@
                             <td><span class="capability-badge capability-badge-neutral" aria-label="Semantics not applicable">N/A</span></td>
                             <td><span class="capability-badge capability-badge-positive" aria-label="Parser available">Yes</span></td>
                             <td><span class="capability-badge capability-badge-positive" aria-label="Type-checker available">Yes</span></td>
+                            <td><span class="capability-badge capability-badge-negative" aria-label="Solver invocation not supported">No</span></td>
                         </tr>
                         <tr>
                             <th scope="row">
@@ -116,6 +125,7 @@
                             <td><span class="capability-badge capability-badge-neutral" aria-label="Semantics not applicable">N/A</span></td>
                             <td><span class="capability-badge capability-badge-positive" aria-label="Parser available">Yes</span></td>
                             <td><span class="capability-badge capability-badge-negative" aria-label="Type-checker not supported">No</span></td>
+                            <td><span class="capability-badge capability-badge-negative" aria-label="Solver invocation not supported">No</span></td>
                         </tr>
                         <tr>
                             <th scope="row">
@@ -133,6 +143,7 @@
                             <td><span class="capability-badge capability-badge-positive" aria-label="Semantics available">Yes</span></td>
                             <td><span class="capability-badge capability-badge-positive" aria-label="Parser available">Yes</span></td>
                             <td><span class="capability-badge capability-badge-positive" aria-label="Type-checker available">Yes</span></td>
+                            <td><span class="capability-badge capability-badge-negative" aria-label="Solver invocation not supported">No</span></td>
                         </tr>
                     </tbody>
                 </table>
