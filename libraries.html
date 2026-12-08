@@ -10,7 +10,7 @@
         crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.17.0/devicon.min.css">
-    <link rel="stylesheet" href="css/site.css?v=full-height-home-4">
+    <link rel="stylesheet" href="css/site.css?v=libraries-tooling-1">
 </head>
 
 <body class="solver-page page-libraries">
@@ -35,12 +35,17 @@
     <header class="page-hero bg-gradient visual-hero visual-hero-libraries text-white">
         <div class="container">
             <h1>Libraries</h1>
-            <p class="lead">Official libraries are available for interacting with the VNN-LIB standard in a variety of languages.</p>
+            <p class="lead">Official libraries are available for interacting with the VNN-LIB standard in a variety of languages. We welcome PRs to these libraries and ports to further languages!</p>
         </div>
     </header>
 
     <main class="page-section">
         <div class="container">
+            <section class="library-section" aria-labelledby="libraries-heading">
+                <div class="library-section-heading">
+                    <h2 id="libraries-heading">Language libraries</h2>
+                    <p>Libraries for parsing, type-checking and working with VNN-LIB queries and for invoking VNN-LIB compliant solvers.</p>
+                </div>
             <div class="library-table-shell">
                 <table class="table library-table">
                     <caption class="sr-only">Official VNN-LIB libraries and the capabilities they currently provide.</caption>
@@ -148,7 +153,28 @@
                     </tbody>
                 </table>
             </div>
-            <p class="library-note text-center">We welcome PRs to these libraries and ports to further languages!</p>
+            </section>
+
+            <section class="library-tooling" aria-labelledby="tooling-heading">
+                <div class="library-section-heading">
+                    <h2 id="tooling-heading">Tooling</h2>
+                    <p>Supporting tools for developers building on the VNN-LIB standard.</p>
+                </div>
+                <div class="tool-grid">
+                    <article class="tool-card">
+                        <div class="tool-card-header">
+                            <div class="language-mark tool-mark" aria-hidden="true"><i class="fas fa-flask"></i></div>
+                            <h3 class="tool-card-title">VNNLIB Test Solver</h3>
+                            <div class="tool-card-links">
+                                <a class="tool-link" target="_blank" rel="noopener" href="https://pypi.org/project/vnnlib-test-solver/"><i class="fab fa-python" aria-hidden="true"></i> PyPI</a>
+                                <a class="tool-link" target="_blank" rel="noopener" href="https://github.com/VNNLIB/VNNLIB-Test-Solver"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </div>
+                        <p class="tool-card-copy">A configurable stand-in solver that implements the command-line interface from the standard. Rather than performing verification, it answers queries from a TOML configuration file, making it easy to test code that invokes VNN-LIB solvers.</p>
+                        <pre class="tool-install"><code>pip install vnnlib-test-solver</code></pre>
+                    </article>
+                </div>
+            </section>
         </div>
     </main>
 
